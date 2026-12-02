@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 344" width="760" height="344" role="img" aria-labelledby="t d">
+<title id="t">How Banalize bans an IP</title>
+<desc id="d">Flow diagram. 1. Log file: Caddy writes one line per request. 2. Regex match: the rule regex matches the line. 3. IP extracted: the address captured at &lt;IP&gt; (blurred). 4. Threshold: max_matches reached within find_time. 5. iptables DROP: the IP is banned for ban_time. 6. Auto-expire: the rule is removed after ban_time. A repeat offender gets ban_time multiplied by recidive_multiplicator.</desc>
+<style>
+  svg { font-family: 'Source Sans Pro','Segoe UI',-apple-system,Helvetica,Arial,sans-serif; }
+  .mono { font-family: 'IBM Plex Mono','SFMono-Regular',Menlo,Consolas,monospace; }
+  .bg   { fill: #ffffff; stroke: #d4d4d4; }
+  .t1   { fill: #1f2937; }
+  .t2   { fill: #4b5563; }
+  .box  { fill: #1c64f2; fill-opacity: .06; stroke: #1c64f2; }
+  .num  { fill: #1c64f2; }
+  .bbox { fill: #dc3c3d; fill-opacity: .07; stroke: #dc3c3d; }
+  .bnum { fill: #dc3c3d; }
+  .mbox { fill: none; stroke: #9ca3af; stroke-dasharray: 4 4; }
+  .flow { stroke: #9ca3af; fill: none; }
+  .head { fill: #9ca3af; }
+  @media (prefers-color-scheme: dark) {
+    .bg   { fill: #111827; stroke: #374151; }
+    .t1   { fill: #ebebec; }
+    .t2   { fill: #9ca3af; }
+    .box  { fill: #338ced; fill-opacity: .10; stroke: #338ced; }
+    .num  { fill: #338ced; }
+    .bbox { fill: #eb6263; fill-opacity: .10; stroke: #eb6263; }
+    .bnum { fill: #eb6263; }
+    .mbox { stroke: #4b5563; }
+    .flow { stroke: #6b7280; }
+    .head { fill: #6b7280; }
+  }
+</style>
+<defs>
+  <filter id="blur" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path class="head" d="M0,0 L10,5 L0,10 z"/>
+  </marker>
+</defs>
+<rect class="bg" x="0.5" y="0.5" width="759" height="343" rx="12" stroke-width="1"/>
+<text class="t1" x="28" y="42" font-size="21" font-weight="700">How Banalize bans an IP</text>
+<text class="t2" x="28" y="66" font-size="14.5">Every rule follows the same path, from a log line to a firewall rule</text>
+
+<!-- Row 1 -->
+<rect class="box" x="26" y="96" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="42" y="120" font-size="12.5" font-weight="700">1</text>
+<text class="t1" x="42" y="144" font-size="15.5" font-weight="700">Log file</text>
+<text class="t2 mono" x="42" y="168" font-size="12.5">access.log</text>
+
+<rect class="box" x="212" y="96" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="228" y="120" font-size="12.5" font-weight="700">2</text>
+<text class="t1" x="228" y="144" font-size="15.5" font-weight="700">Regex match</text>
+<text class="t2 mono" x="228" y="168" font-size="12.5">&lt;IP&gt;.*(401|403)$</text>
+
+<rect class="box" x="398" y="96" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="414" y="120" font-size="12.5" font-weight="700">3</text>
+<text class="t1" x="414" y="144" font-size="15.5" font-weight="700">IP extracted</text>
+<text class="t2 mono" x="414" y="168" font-size="12.5" filter="url(#blur)">000.0.000.0</text>
+
+<rect class="box" x="584" y="96" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="600" y="120" font-size="12.5" font-weight="700">4</text>
+<text class="t1" x="600" y="144" font-size="15.5" font-weight="700">Threshold</text>
+<text class="t2 mono" x="600" y="168" font-size="12.5">max_matches</text>
+
+<line class="flow" x1="176" y1="140" x2="210" y2="140" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line class="flow" x1="362" y1="140" x2="396" y2="140" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line class="flow" x1="548" y1="140" x2="582" y2="140" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line class="flow" x1="659" y1="184" x2="659" y2="230" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<!-- Row 2 -->
+<rect class="bbox" x="584" y="232" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="bnum" x="600" y="256" font-size="12.5" font-weight="700">5</text>
+<text class="t1" x="600" y="280" font-size="15.5" font-weight="700">iptables DROP</text>
+<text class="t2" x="600" y="304" font-size="13">banned for ban_time</text>
+
+<rect class="box" x="398" y="232" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="414" y="256" font-size="12.5" font-weight="700">6</text>
+<text class="t1" x="414" y="280" font-size="15.5" font-weight="700">Auto-expire</text>
+<text class="t2" x="414" y="304" font-size="13">rule removed</text>
+
+<line class="flow" x1="584" y1="276" x2="550" y2="276" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<!-- Recidive note -->
+<rect class="mbox" x="26" y="232" width="336" height="88" rx="8" stroke-width="1.2"/>
+<text class="t1" x="42" y="262" font-size="14.5" font-weight="700">Comes back?</text>
+<text class="t2" x="42" y="284" font-size="13">The next ban lasts longer:</text>
+<text class="t2 mono" x="42" y="306" font-size="12.5">ban_time × recidive_multiplicator</text>
+<line class="flow" x1="398" y1="276" x2="364" y2="276" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+</svg>

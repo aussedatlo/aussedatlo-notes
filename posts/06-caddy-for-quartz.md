@@ -95,6 +95,7 @@ With this configuration, any errors ranging from `401` to `410` will be displaye
 
 ## Ressources
 
+- Deploy the blog automatically on each push: [[07-quartz-auto-deploy]]
 - Quartz
   - [Quartz Github](https://github.com/jackyzha0/quartz)
   - [Quartz Documentation](https://www.quartz-scheduler.org/documentation/)

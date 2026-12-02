@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 278" width="760" height="278" role="img" aria-labelledby="t d">
+<title id="t">Hunting for AI keys</title>
+<desc id="d">Horizontal bar chart on a 0 to 100% scale. /.claude/settings.json 54%, /.cursor/mcp.json 42%, /.env.anthropic 38%, /.env.openai 25%.</desc>
+<style>
+  svg { font-family: 'Source Sans Pro','Segoe UI',-apple-system,Helvetica,Arial,sans-serif; }
+  .bg   { fill: #ffffff; stroke: #d4d4d4; }
+  .t1   { fill: #1f2937; }
+  .t2   { fill: #4b5563; }
+  .grid { stroke: #e5e7eb; }
+  .axis { stroke: #9ca3af; }
+  .mark { fill: #1c64f2; }
+  .mute { fill: #9ca3af; }
+  .ban  { fill: #dc3c3d; stroke: #dc3c3d; }
+  .zone { fill: #dc3c3d; fill-opacity: .07; }
+  .ring { stroke: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    .bg   { fill: #111827; stroke: #374151; }
+    .t1   { fill: #ebebec; }
+    .t2   { fill: #9ca3af; }
+    .grid { stroke: #1f2937; }
+    .axis { stroke: #4b5563; }
+    .mark { fill: #338ced; }
+    .mute { fill: #4b5563; }
+    .ban  { fill: #eb6263; stroke: #eb6263; }
+    .zone { fill: #eb6263; fill-opacity: .10; }
+    .ring { stroke: #111827; }
+  }
+</style>
+<rect class="bg" x="0.5" y="0.5" width="759" height="277" rx="12" stroke-width="1"/>
+<text class="t1" x="28" y="42" font-size="21" font-weight="700">Hunting for AI keys</text>
+<text class="t2" x="28" y="66" font-size="14.5">Share of the Belgian scanner&#x27;s bursts that request each path</text>
+<line class="axis" x1="238" y1="90" x2="238" y2="226" stroke-width="1"/>
+<text class="t1" x="226" y="112.0" font-size="14.5" text-anchor="end"><tspan style="font-family: 'IBM Plex Mono',ui-monospace,monospace" font-size="13.5">/.claude/settings.json</tspan></text>
+<g class="mark"><path d="M238,96 h234.7 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-234.7 z"/></g>
+<text class="t1" x="484.7" y="112.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">54%</text>
+<text class="t1" x="226" y="146.0" font-size="14.5" text-anchor="end"><tspan style="font-family: 'IBM Plex Mono',ui-monospace,monospace" font-size="13.5">/.cursor/mcp.json</tspan></text>
+<g class="mark"><path d="M238,130 h181.6 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-181.6 z"/></g>
+<text class="t1" x="431.6" y="146.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">42%</text>
+<text class="t1" x="226" y="180.0" font-size="14.5" text-anchor="end"><tspan style="font-family: 'IBM Plex Mono',ui-monospace,monospace" font-size="13.5">/.env.anthropic</tspan></text>
+<g class="mark"><path d="M238,164 h164.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-164.0 z"/></g>
+<text class="t1" x="414.0" y="180.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">38%</text>
+<text class="t1" x="226" y="214.0" font-size="14.5" text-anchor="end"><tspan style="font-family: 'IBM Plex Mono',ui-monospace,monospace" font-size="13.5">/.env.openai</tspan></text>
+<g class="mark"><path d="M238,198 h106.5 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-106.5 z"/></g>
+<text class="t1" x="356.5" y="214.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">25%</text>
+<text class="t2" x="28" y="260" font-size="12">Source: 48 bursts from the Belgian scanner, my Caddy access log.</text>
+</svg>

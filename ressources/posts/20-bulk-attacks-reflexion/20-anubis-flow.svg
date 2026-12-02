@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="t d">
+<title id="t">How Anubis filters scrapers</title>
+<desc id="d">Flow diagram. 1. Request: from a visitor, an app or a bot. 2. Caddy routes it: local network, apps and API clients go straight to the service. Public websites go to 3. Anubis, a proof-of-work check, then 4. the service. A browser solves the challenge in under a second, once a week. A scraper pays the proof of work for every page it fetches.</desc>
+<style>
+  svg { font-family: 'Source Sans Pro','Segoe UI',-apple-system,Helvetica,Arial,sans-serif; }
+  .mono { font-family: 'IBM Plex Mono','SFMono-Regular',Menlo,Consolas,monospace; }
+  .bg   { fill: #ffffff; stroke: #d4d4d4; }
+  .t1   { fill: #1f2937; }
+  .t2   { fill: #4b5563; }
+  .box  { fill: #1c64f2; fill-opacity: .06; stroke: #1c64f2; }
+  .num  { fill: #1c64f2; }
+  .bbox { fill: #dc3c3d; fill-opacity: .07; stroke: #dc3c3d; }
+  .bnum { fill: #dc3c3d; }
+  .flow { stroke: #9ca3af; fill: none; }
+  .head { fill: #9ca3af; }
+  @media (prefers-color-scheme: dark) {
+    .bg   { fill: #111827; stroke: #374151; }
+    .t1   { fill: #ebebec; }
+    .t2   { fill: #9ca3af; }
+    .box  { fill: #338ced; fill-opacity: .10; stroke: #338ced; }
+    .num  { fill: #338ced; }
+    .bbox { fill: #eb6263; fill-opacity: .10; stroke: #eb6263; }
+    .bnum { fill: #eb6263; }
+    .flow { stroke: #6b7280; }
+    .head { fill: #6b7280; }
+  }
+</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path class="head" d="M0,0 L10,5 L0,10 z"/>
+  </marker>
+</defs>
+<rect class="bg" x="0.5" y="0.5" width="759" height="371" rx="12" stroke-width="1"/>
+<text class="t1" x="28" y="42" font-size="21" font-weight="700">How Anubis filters scrapers</text>
+<text class="t2" x="28" y="66" font-size="14.5">Caddy decides who gets the challenge, the challenge decides who pays</text>
+
+<!-- Bypass path: Caddy -> Service -->
+<path class="flow" d="M287,124 V100 H659 V122" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect class="bg" x="352" y="90" width="242" height="20" style="stroke:none"/>
+<text class="t2" x="473" y="105" font-size="13" text-anchor="middle">LAN, apps and API skip the challenge</text>
+
+<!-- Row 1 -->
+<rect class="box" x="26" y="124" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="42" y="148" font-size="12.5" font-weight="700">1</text>
+<text class="t1" x="42" y="172" font-size="15.5" font-weight="700">Request</text>
+<text class="t2" x="42" y="196" font-size="13">visitor, app or bot</text>
+
+<rect class="box" x="212" y="124" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="228" y="148" font-size="12.5" font-weight="700">2</text>
+<text class="t1" x="228" y="172" font-size="15.5" font-weight="700">Caddy</text>
+<text class="t2" x="228" y="196" font-size="13">routes the request</text>
+
+<rect class="box" x="398" y="124" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="414" y="148" font-size="12.5" font-weight="700">3</text>
+<text class="t1" x="414" y="172" font-size="15.5" font-weight="700">Anubis</text>
+<text class="t2" x="414" y="196" font-size="13">proof-of-work check</text>
+
+<rect class="box" x="584" y="124" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="num" x="600" y="148" font-size="12.5" font-weight="700">4</text>
+<text class="t1" x="600" y="172" font-size="15.5" font-weight="700">Service</text>
+<text class="t2" x="600" y="196" font-size="13">your website</text>
+
+<line class="flow" x1="176" y1="168" x2="210" y2="168" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line class="flow" x1="362" y1="168" x2="396" y2="168" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<!-- Row 2: outcomes of the challenge -->
+<path class="flow" d="M440,212 V234 H194 V256" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line class="flow" x1="510" y1="212" x2="510" y2="256" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path class="flow" d="M548,302 H659 V214" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect class="bbox" x="26" y="258" width="336" height="88" rx="8" stroke-width="1.5"/>
+<text class="t1" x="42" y="290" font-size="15.5" font-weight="700">Scraper</text>
+<text class="t2" x="42" y="314" font-size="13">pays the proof of work for every page,</text>
+<text class="t2" x="42" y="332" font-size="13">thousands of pages cost thousands of challenges</text>
+
+<rect class="box" x="398" y="258" width="150" height="88" rx="8" stroke-width="1.5"/>
+<text class="t1" x="414" y="290" font-size="15.5" font-weight="700">Browser</text>
+<text class="t2" x="414" y="314" font-size="13">solves it in &lt; 1 s,</text>
+<text class="t2" x="414" y="332" font-size="13">once a week</text>
+</svg>

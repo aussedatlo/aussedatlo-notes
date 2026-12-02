@@ -32,7 +32,7 @@ xcaddy build \
 ```
 
 > [!note] Note
-> **transform-encoder** is a plugin that provides the capability to format entry logs with a distinct and customizable structure, useful for tools like **fail2ban** that will parse logs.
+> **transform-encoder** is a plugin that provides the capability to format entry logs with a distinct and customizable structure, useful for tools like **fail2ban** that will parse logs (see [[05-fail2ban-for-caddy]]).
 
 ---
 

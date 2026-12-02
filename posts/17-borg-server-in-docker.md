@@ -7,6 +7,7 @@ tags:
   - cloud
   - network
   - security
+  - ssh
 date: 2024-08-21
 description: How to setup BorgBackup server to remotely backup your server
 icon: 💾

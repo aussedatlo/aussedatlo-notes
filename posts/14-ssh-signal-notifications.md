@@ -5,6 +5,8 @@ tags:
   - notifications
   - signal
   - ssh
+  - docker
+  - self-host
 date: 2024-06-26
 description: How to get instant notifications on new SSH login with Signal chat app
 icon: 🔔

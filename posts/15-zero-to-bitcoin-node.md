@@ -7,6 +7,7 @@ tags:
   - mempool
   - network
   - self-host
+  - tor
 date: 2024-07-21
 description: Installing Bitcoin Node and Electrs with Docker Containers
 icon: 🪙
@@ -356,6 +357,8 @@ docker compose up -d
 ## Conclusion
 
 With this configuration, you now have a fully functioning Bitcoin node with an Electrum server alongside it, enabling you to perform secure and efficient transactions, manage your wallet, and serve lightweight clients by providing them with fast and reliable access to the Bitcoin blockchain.
+
+To explore the blockchain with your own node, add a Mempool explorer on top of it: see [[16-mempool-with-bitcoin-node]].
 
 
 ---

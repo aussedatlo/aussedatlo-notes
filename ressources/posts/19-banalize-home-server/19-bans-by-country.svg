@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 448" width="760" height="448" role="img" aria-labelledby="t d">
+<title id="t">Banned IPs by country</title>
+<desc id="d">Horizontal bar chart. United States 518, The Netherlands 89, Belgium 64, France 63, Poland 50, Bulgaria 44, Germany 38, Singapore 31, other countries 229.</desc>
+<style>
+  svg { font-family: 'Source Sans Pro','Segoe UI',-apple-system,Helvetica,Arial,sans-serif; }
+  .bg   { fill: #ffffff; stroke: #d4d4d4; }
+  .t1   { fill: #1f2937; }
+  .t2   { fill: #4b5563; }
+  .grid { stroke: #e5e7eb; }
+  .axis { stroke: #9ca3af; }
+  .mark { fill: #1c64f2; }
+  .mute { fill: #9ca3af; }
+  .ban  { fill: #dc3c3d; stroke: #dc3c3d; }
+  .zone { fill: #dc3c3d; fill-opacity: .07; }
+  .ring { stroke: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    .bg   { fill: #111827; stroke: #374151; }
+    .t1   { fill: #ebebec; }
+    .t2   { fill: #9ca3af; }
+    .grid { stroke: #1f2937; }
+    .axis { stroke: #4b5563; }
+    .mark { fill: #338ced; }
+    .mute { fill: #4b5563; }
+    .ban  { fill: #eb6263; stroke: #eb6263; }
+    .zone { fill: #eb6263; fill-opacity: .10; }
+    .ring { stroke: #111827; }
+  }
+</style>
+<rect class="bg" x="0.5" y="0.5" width="759" height="447" rx="12" stroke-width="1"/>
+<text class="t1" x="28" y="42" font-size="21" font-weight="700">Banned IPs by country</text>
+<text class="t2" x="28" y="66" font-size="14.5">1,126 bans across 46 countries, June to December 2026</text>
+<line class="axis" x1="198" y1="90" x2="198" y2="396" stroke-width="1"/>
+<text class="t1" x="186" y="112.0" font-size="14.5" text-anchor="end">United States</text>
+<g class="mark"><path d="M198,96 h478.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-478.0 z"/></g>
+<text class="t1" x="688.0" y="112.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">518</text>
+<text class="t1" x="186" y="146.0" font-size="14.5" text-anchor="end">The Netherlands</text>
+<g class="mark"><path d="M198,130 h78.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-78.8 z"/></g>
+<text class="t1" x="288.8" y="146.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">89</text>
+<text class="t1" x="186" y="180.0" font-size="14.5" text-anchor="end">Belgium</text>
+<g class="mark"><path d="M198,164 h55.6 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-55.6 z"/></g>
+<text class="t1" x="265.6" y="180.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">64</text>
+<text class="t1" x="186" y="214.0" font-size="14.5" text-anchor="end">France</text>
+<g class="mark"><path d="M198,198 h54.6 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-54.6 z"/></g>
+<text class="t1" x="264.6" y="214.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">63</text>
+<text class="t1" x="186" y="248.0" font-size="14.5" text-anchor="end">Poland</text>
+<g class="mark"><path d="M198,232 h42.5 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-42.5 z"/></g>
+<text class="t1" x="252.5" y="248.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">50</text>
+<text class="t1" x="186" y="282.0" font-size="14.5" text-anchor="end">Bulgaria</text>
+<g class="mark"><path d="M198,266 h36.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-36.9 z"/></g>
+<text class="t1" x="246.9" y="282.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">44</text>
+<text class="t1" x="186" y="316.0" font-size="14.5" text-anchor="end">Germany</text>
+<g class="mark"><path d="M198,300 h31.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-31.4 z"/></g>
+<text class="t1" x="241.4" y="316.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">38</text>
+<text class="t1" x="186" y="350.0" font-size="14.5" text-anchor="end">Singapore</text>
+<g class="mark"><path d="M198,334 h24.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-24.8 z"/></g>
+<text class="t1" x="234.8" y="350.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">31</text>
+<text class="t1" x="186" y="384.0" font-size="14.5" text-anchor="end">Other 38 countries</text>
+<g class="mute"><path d="M198,368 h209.1 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-209.1 z"/></g>
+<text class="t1" x="419.1" y="384.0" font-size="14" font-weight="600" style="font-variant-numeric: tabular-nums">229</text>
+<text class="t2" x="28" y="430" font-size="12">Source: Banalize on my home server, as of December 2, 2026</text>
+</svg>

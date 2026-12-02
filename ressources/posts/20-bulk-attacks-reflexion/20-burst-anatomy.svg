@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 282.0" width="760" height="282.0" role="img" aria-labelledby="t d">
+<title id="t">One burst: 68 requests in 99 ms</title>
+<desc id="d">Dot plot of 68 requests over 99 milliseconds. The ban is applied 8 ms after the first request; 67 requests come after it.</desc>
+<style>
+  svg { font-family: 'Source Sans Pro','Segoe UI',-apple-system,Helvetica,Arial,sans-serif; }
+  .bg   { fill: #ffffff; stroke: #d4d4d4; }
+  .t1   { fill: #1f2937; }
+  .t2   { fill: #4b5563; }
+  .grid { stroke: #e5e7eb; }
+  .axis { stroke: #9ca3af; }
+  .mark { fill: #1c64f2; }
+  .mute { fill: #9ca3af; }
+  .ban  { fill: #dc3c3d; stroke: #dc3c3d; }
+  .zone { fill: #dc3c3d; fill-opacity: .07; }
+  .ring { stroke: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    .bg   { fill: #111827; stroke: #374151; }
+    .t1   { fill: #ebebec; }
+    .t2   { fill: #9ca3af; }
+    .grid { stroke: #1f2937; }
+    .axis { stroke: #4b5563; }
+    .mark { fill: #338ced; }
+    .mute { fill: #4b5563; }
+    .ban  { fill: #eb6263; stroke: #eb6263; }
+    .zone { fill: #eb6263; fill-opacity: .10; }
+    .ring { stroke: #111827; }
+  }
+</style>
+<rect class="bg" x="0.5" y="0.5" width="759" height="281.0" rx="12" stroke-width="1"/>
+<text class="t1" x="28" y="42" font-size="21" font-weight="700">One burst: 68 requests in 99 ms</text>
+<text class="t2" x="28" y="66" font-size="14.5">A Google Cloud IP from Belgium, Nov 24. Each dot is one request, as Banalize read it.</text>
+<line class="grid" x1="60.0" y1="118.0" x2="60.0" y2="212.0" stroke-width="1"/>
+<text class="t2" x="60.0" y="234.0" font-size="13" text-anchor="middle">0 ms</text>
+<line class="grid" x1="192.0" y1="118.0" x2="192.0" y2="212.0" stroke-width="1"/>
+<text class="t2" x="192.0" y="234.0" font-size="13" text-anchor="middle">20 ms</text>
+<line class="grid" x1="324.0" y1="118.0" x2="324.0" y2="212.0" stroke-width="1"/>
+<text class="t2" x="324.0" y="234.0" font-size="13" text-anchor="middle">40 ms</text>
+<line class="grid" x1="456.0" y1="118.0" x2="456.0" y2="212.0" stroke-width="1"/>
+<text class="t2" x="456.0" y="234.0" font-size="13" text-anchor="middle">60 ms</text>
+<line class="grid" x1="588.0" y1="118.0" x2="588.0" y2="212.0" stroke-width="1"/>
+<text class="t2" x="588.0" y="234.0" font-size="13" text-anchor="middle">80 ms</text>
+<line class="grid" x1="720.0" y1="118.0" x2="720.0" y2="212.0" stroke-width="1"/>
+<text class="t2" x="720.0" y="234.0" font-size="13" text-anchor="middle">100 ms</text>
+<rect class="zone" x="112.8" y="118.0" width="608.6" height="94.0"/>
+<line class="axis" x1="60" y1="212.0" x2="720" y2="212.0" stroke-width="1"/>
+<circle class="mark ring" cx="66.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="132.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="132.6" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="145.8" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="159.0" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="159.0" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="172.2" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="172.2" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="185.4" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="198.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="198.6" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="211.8" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="211.8" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="225.0" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="238.2" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="238.2" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="251.4" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="251.4" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="264.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="277.8" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="277.8" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="291.0" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="304.2" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="317.4" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="330.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="330.6" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="343.8" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="357.0" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="370.2" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="370.2" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="383.4" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="383.4" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="396.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="396.6" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="409.8" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="423.0" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="423.0" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="436.2" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="436.2" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="436.2" cy="184.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="449.4" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="449.4" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="449.4" cy="184.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="462.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="581.4" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="594.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="594.6" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="607.8" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="607.8" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="607.8" cy="184.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="621.0" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="621.0" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="634.2" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="634.2" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="634.2" cy="184.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="647.4" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="647.4" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="647.4" cy="184.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="647.4" cy="173.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="660.6" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="660.6" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="660.6" cy="184.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="673.8" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="673.8" cy="195.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="673.8" cy="184.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="673.8" cy="173.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="713.4" cy="206.5" r="4.5" stroke-width="2"/>
+<circle class="mark ring" cx="713.4" cy="195.5" r="4.5" stroke-width="2"/>
+<line class="ban" x1="112.8" y1="112.0" x2="112.8" y2="212.0" stroke-width="2"/>
+<text class="t1" x="120.8" y="130.0" font-size="14" font-weight="700">Ban applied at +8 ms</text>
+<text class="t2" x="120.8" y="147.0" font-size="13.5">67 more requests were already in the log</text>
+<text class="t2" x="28" y="264.0" font-size="12">Dots are stacked in 2 ms bins. Source: Banalize match timestamps.</text>
+</svg>

@@ -5,6 +5,7 @@ tags:
   - fail2ban
   - security
   - self-host
+  - ssh
 date: 2023-12-21
 description: Defend your services from potential threats using Fail2Ban, an advanced log monitoring, in a Docker environment.
 icon: 📛
@@ -161,5 +162,6 @@ Status for the jail: sshd
 
 ## Ressources
 
+- Next step, protect Caddy with Fail2Ban: [[05-fail2ban-for-caddy]]
 - [Docker image from crazy-max](https://github.com/crazy-max/docker-fail2ban/tree/master)
 - Photo by [Marco Chilese](https://unsplash.com/@chmarco?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash) on [Unsplash](https://unsplash.com/photos/gray-metal-frame-2sMbKyQvom4?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)

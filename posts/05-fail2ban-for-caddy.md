@@ -151,6 +151,9 @@ docker compose restart
 
 ![[05-ban-local-firewall.png]]
 
+> [!note] Update
+> I now use my own tool instead of Fail2Ban, with a dashboard to see who gets banned and why: see [[19-banalize-home-server]].
+
 ---
 
 ## Ressources
